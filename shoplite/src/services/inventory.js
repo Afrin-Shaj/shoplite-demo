@@ -17,6 +17,7 @@ export function getStock(productId) {
 export function reserve(productId, qty) {
   const r = row(productId);
   const n = positiveInt(qty, 'qty');
+  if (n > r.stock - r.reserved) throw conflict('Not enough stock available');
   r.reserved += n;
   return getStock(productId);
 }

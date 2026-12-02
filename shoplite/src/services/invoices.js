@@ -1,6 +1,6 @@
 import { getOrder, priceOrder } from './orders.js';
 import { getCustomer } from './customers.js';
-import { getProduct } from './products.js';
+import { findProduct } from './products.js';
 import { addMonths, toISODate } from '../lib/dates.js';
 import { formatINR } from '../lib/money.js';
 
@@ -14,7 +14,7 @@ export function buildInvoice(orderId) {
     orderId: order.id,
     billTo: { name: customer.name, email: customer.email, city: customer.city },
     lines: order.items.map((i) => {
-      const p = getProduct(i.productId);
+      const p = findProduct(i.productId);
       return { productId: p.id, name: p.name, qty: i.qty, unitPrice: p.price, amount: p.price * i.qty };
     }),
     ...pricing,

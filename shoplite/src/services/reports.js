@@ -9,7 +9,7 @@ export function salesSummary() {
   const revenue = round2(counted.reduce((sum, o) => sum + priceOrder(o, new Date(o.createdAt)).total, 0));
   const byStatus = {};
   for (const o of table('orders')) byStatus[o.status] = (byStatus[o.status] ?? 0) + 1;
-  return { orders: counted.length, revenue, averageOrderValue: round2(revenue / counted.length), byStatus };
+  return { orders: counted.length, revenue, averageOrderValue: counted.length ? round2(revenue / counted.length) : 0, byStatus };
 }
 
 export function topRated(limit = 5) {

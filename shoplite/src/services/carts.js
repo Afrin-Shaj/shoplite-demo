@@ -34,5 +34,5 @@ export function removeItem(customerId, productId) {
 }
 
 export function cartTotal(cart) {
-  return round2(cart.items.reduce((sum, i) => sum + getProduct(i.productId).price, 0));
+  return round2(cart.items.reduce((sum, i) => sum + getProduct(i.productId).price * i.qty, 0));
 }

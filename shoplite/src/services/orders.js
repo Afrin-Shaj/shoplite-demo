@@ -3,7 +3,7 @@ import { paginate } from '../lib/paginate.js';
 import { notFound, badRequest, conflict } from '../lib/errors.js';
 import { requireFields, positiveInt } from '../lib/validate.js';
 import { round2, gst } from '../lib/money.js';
-import { getProduct } from './products.js';
+import { getProduct, findProduct } from './products.js';
 import { getCustomer } from './customers.js';
 import { applyCoupon } from './coupons.js';
 import { reserve } from './inventory.js';
@@ -22,7 +22,7 @@ export function getOrder(id) {
 }
 
 export function priceOrder(order, now = new Date()) {
-  const subtotal = round2(order.items.reduce((sum, i) => sum + getProduct(i.productId).price * i.qty, 0));
+  const subtotal = round2(order.items.reduce((sum, i) => sum + findProduct(i.productId).price * i.qty, 0));
   const { discount, applied } = applyCoupon(subtotal, order.couponCode, now);
   const taxable = round2(subtotal - discount);
   const tax = gst(taxable);
@@ -51,7 +51,7 @@ export function createOrder(body, now = new Date()) {
 export function cancelOrder(id) {
   const order = getOrder(id);
   if (order.status === 'cancelled') throw conflict('Order is already cancelled');
-  if (order.status === 'delivered') throw conflict('Delivered orders cannot be cancelled');
+  if (!['pending', 'paid'].includes(order.status)) throw conflict(`${order.status} orders cannot be cancelled`);
   order.status = 'cancelled';
   return order;
 }

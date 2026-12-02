@@ -16,6 +16,13 @@ export function getProduct(id) {
   return product;
 }
 
+// Like getProduct but also returns soft-deleted products, so existing orders keep pricing.
+export function findProduct(id) {
+  const product = table('products').find((p) => p.id === id);
+  if (!product) throw notFound('Product');
+  return product;
+}
+
 export function createProduct(body) {
   requireFields(body, ['name', 'price', 'categoryId']);
   const price = Number(body.price);
@@ -27,8 +34,7 @@ export function createProduct(body) {
 
 export function deleteProduct(id) {
   const products = table('products');
-  const index = products.findIndex((p) => p.id === id);
-  if (index === -1) throw notFound('Product');
-  // TODO: soft delete instead, orders still reference this product
-  products.splice(index, 1);
+  const product = products.find((p) => p.id === id && !p.deleted);
+  if (!product) throw notFound('Product');
+  product.deleted = true; // soft delete: orders still reference this product
 }
