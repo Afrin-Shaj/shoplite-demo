@@ -1,0 +1,9 @@
+[
+  {
+    "id": "RT-001",
+    "orderId": "O-0001",
+    "reason": "Damaged item",
+    "status": "requested",
+    "requestedAt": "2026-11-20T09:00:00Z"
+  }
+]

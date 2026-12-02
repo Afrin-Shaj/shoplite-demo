@@ -1,0 +1,499 @@
+[
+  {
+    "id": "R-001",
+    "productId": "P-001",
+    "customerId": "C-017",
+    "rating": 5,
+    "comment": "Works as expected"
+  },
+  {
+    "id": "R-002",
+    "productId": "P-001",
+    "customerId": "C-015",
+    "rating": 2,
+    "comment": "Delivery was slow"
+  },
+  {
+    "id": "R-003",
+    "productId": "P-002",
+    "customerId": "C-022",
+    "rating": 5,
+    "comment": "Excellent quality"
+  },
+  {
+    "id": "R-004",
+    "productId": "P-002",
+    "customerId": "C-013",
+    "rating": 4,
+    "comment": "Delivery was slow"
+  },
+  {
+    "id": "R-005",
+    "productId": "P-002",
+    "customerId": "C-007",
+    "rating": 3,
+    "comment": "Would buy again"
+  },
+  {
+    "id": "R-006",
+    "productId": "P-002",
+    "customerId": "C-007",
+    "rating": 3,
+    "comment": "Average"
+  },
+  {
+    "id": "R-007",
+    "productId": "P-003",
+    "customerId": "C-002",
+    "rating": 3,
+    "comment": "Good value"
+  },
+  {
+    "id": "R-008",
+    "productId": "P-003",
+    "customerId": "C-003",
+    "rating": 4,
+    "comment": "Average"
+  },
+  {
+    "id": "R-009",
+    "productId": "P-003",
+    "customerId": "C-006",
+    "rating": 2,
+    "comment": "Good value"
+  },
+  {
+    "id": "R-010",
+    "productId": "P-004",
+    "customerId": "C-017",
+    "rating": 4,
+    "comment": "Excellent quality"
+  },
+  {
+    "id": "R-011",
+    "productId": "P-004",
+    "customerId": "C-008",
+    "rating": 4,
+    "comment": "Good value"
+  },
+  {
+    "id": "R-012",
+    "productId": "P-004",
+    "customerId": "C-015",
+    "rating": 3,
+    "comment": "Works as expected"
+  },
+  {
+    "id": "R-013",
+    "productId": "P-004",
+    "customerId": "C-009",
+    "rating": 5,
+    "comment": "Good value"
+  },
+  {
+    "id": "R-014",
+    "productId": "P-005",
+    "customerId": "C-012",
+    "rating": 4,
+    "comment": "Excellent quality"
+  },
+  {
+    "id": "R-015",
+    "productId": "P-005",
+    "customerId": "C-011",
+    "rating": 3,
+    "comment": "Good value"
+  },
+  {
+    "id": "R-016",
+    "productId": "P-005",
+    "customerId": "C-010",
+    "rating": 3,
+    "comment": "Would buy again"
+  },
+  {
+    "id": "R-017",
+    "productId": "P-006",
+    "customerId": "C-001",
+    "rating": 4,
+    "comment": "Average"
+  },
+  {
+    "id": "R-018",
+    "productId": "P-006",
+    "customerId": "C-003",
+    "rating": 5,
+    "comment": "Would buy again"
+  },
+  {
+    "id": "R-019",
+    "productId": "P-007",
+    "customerId": "C-008",
+    "rating": 2,
+    "comment": "Good value"
+  },
+  {
+    "id": "R-020",
+    "productId": "P-007",
+    "customerId": "C-009",
+    "rating": 2,
+    "comment": "Works as expected"
+  },
+  {
+    "id": "R-021",
+    "productId": "P-008",
+    "customerId": "C-019",
+    "rating": 2,
+    "comment": "Average"
+  },
+  {
+    "id": "R-022",
+    "productId": "P-008",
+    "customerId": "C-001",
+    "rating": 4,
+    "comment": "Would buy again"
+  },
+  {
+    "id": "R-023",
+    "productId": "P-008",
+    "customerId": "C-021",
+    "rating": 3,
+    "comment": "Good value"
+  },
+  {
+    "id": "R-024",
+    "productId": "P-008",
+    "customerId": "C-019",
+    "rating": 3,
+    "comment": "Delivery was slow"
+  },
+  {
+    "id": "R-025",
+    "productId": "P-009",
+    "customerId": "C-011",
+    "rating": 5,
+    "comment": "Works as expected"
+  },
+  {
+    "id": "R-026",
+    "productId": "P-009",
+    "customerId": "C-010",
+    "rating": 3,
+    "comment": "Good value"
+  },
+  {
+    "id": "R-027",
+    "productId": "P-009",
+    "customerId": "C-023",
+    "rating": 5,
+    "comment": "Delivery was slow"
+  },
+  {
+    "id": "R-028",
+    "productId": "P-009",
+    "customerId": "C-023",
+    "rating": 3,
+    "comment": "Excellent quality"
+  },
+  {
+    "id": "R-029",
+    "productId": "P-010",
+    "customerId": "C-022",
+    "rating": 3,
+    "comment": "Good value"
+  },
+  {
+    "id": "R-030",
+    "productId": "P-011",
+    "customerId": "C-002",
+    "rating": 3,
+    "comment": "Delivery was slow"
+  },
+  {
+    "id": "R-031",
+    "productId": "P-012",
+    "customerId": "C-004",
+    "rating": 5,
+    "comment": "Average"
+  },
+  {
+    "id": "R-032",
+    "productId": "P-012",
+    "customerId": "C-018",
+    "rating": 2,
+    "comment": "Delivery was slow"
+  },
+  {
+    "id": "R-033",
+    "productId": "P-012",
+    "customerId": "C-001",
+    "rating": 3,
+    "comment": "Average"
+  },
+  {
+    "id": "R-034",
+    "productId": "P-013",
+    "customerId": "C-001",
+    "rating": 5,
+    "comment": "Good value"
+  },
+  {
+    "id": "R-035",
+    "productId": "P-013",
+    "customerId": "C-024",
+    "rating": 2,
+    "comment": "Delivery was slow"
+  },
+  {
+    "id": "R-036",
+    "productId": "P-013",
+    "customerId": "C-017",
+    "rating": 2,
+    "comment": "Delivery was slow"
+  },
+  {
+    "id": "R-037",
+    "productId": "P-014",
+    "customerId": "C-009",
+    "rating": 2,
+    "comment": "Would buy again"
+  },
+  {
+    "id": "R-038",
+    "productId": "P-014",
+    "customerId": "C-008",
+    "rating": 3,
+    "comment": "Works as expected"
+  },
+  {
+    "id": "R-039",
+    "productId": "P-014",
+    "customerId": "C-024",
+    "rating": 5,
+    "comment": "Average"
+  },
+  {
+    "id": "R-040",
+    "productId": "P-014",
+    "customerId": "C-013",
+    "rating": 2,
+    "comment": "Average"
+  },
+  {
+    "id": "R-041",
+    "productId": "P-015",
+    "customerId": "C-002",
+    "rating": 3,
+    "comment": "Good value"
+  },
+  {
+    "id": "R-042",
+    "productId": "P-015",
+    "customerId": "C-020",
+    "rating": 3,
+    "comment": "Would buy again"
+  },
+  {
+    "id": "R-043",
+    "productId": "P-015",
+    "customerId": "C-009",
+    "rating": 4,
+    "comment": "Excellent quality"
+  },
+  {
+    "id": "R-044",
+    "productId": "P-016",
+    "customerId": "C-001",
+    "rating": 5,
+    "comment": "Good value"
+  },
+  {
+    "id": "R-045",
+    "productId": "P-016",
+    "customerId": "C-016",
+    "rating": 4,
+    "comment": "Delivery was slow"
+  },
+  {
+    "id": "R-046",
+    "productId": "P-017",
+    "customerId": "C-023",
+    "rating": 3,
+    "comment": "Delivery was slow"
+  },
+  {
+    "id": "R-047",
+    "productId": "P-018",
+    "customerId": "C-010",
+    "rating": 4,
+    "comment": "Average"
+  },
+  {
+    "id": "R-048",
+    "productId": "P-018",
+    "customerId": "C-015",
+    "rating": 5,
+    "comment": "Good value"
+  },
+  {
+    "id": "R-049",
+    "productId": "P-018",
+    "customerId": "C-018",
+    "rating": 3,
+    "comment": "Would buy again"
+  },
+  {
+    "id": "R-050",
+    "productId": "P-018",
+    "customerId": "C-003",
+    "rating": 5,
+    "comment": "Good value"
+  },
+  {
+    "id": "R-051",
+    "productId": "P-019",
+    "customerId": "C-015",
+    "rating": 2,
+    "comment": "Excellent quality"
+  },
+  {
+    "id": "R-052",
+    "productId": "P-019",
+    "customerId": "C-015",
+    "rating": 4,
+    "comment": "Average"
+  },
+  {
+    "id": "R-053",
+    "productId": "P-019",
+    "customerId": "C-007",
+    "rating": 3,
+    "comment": "Good value"
+  },
+  {
+    "id": "R-054",
+    "productId": "P-020",
+    "customerId": "C-005",
+    "rating": 4,
+    "comment": "Would buy again"
+  },
+  {
+    "id": "R-055",
+    "productId": "P-021",
+    "customerId": "C-020",
+    "rating": 4,
+    "comment": "Good value"
+  },
+  {
+    "id": "R-056",
+    "productId": "P-021",
+    "customerId": "C-023",
+    "rating": 4,
+    "comment": "Works as expected"
+  },
+  {
+    "id": "R-057",
+    "productId": "P-022",
+    "customerId": "C-016",
+    "rating": 5,
+    "comment": "Good value"
+  },
+  {
+    "id": "R-058",
+    "productId": "P-022",
+    "customerId": "C-006",
+    "rating": 2,
+    "comment": "Average"
+  },
+  {
+    "id": "R-059",
+    "productId": "P-022",
+    "customerId": "C-022",
+    "rating": 5,
+    "comment": "Average"
+  },
+  {
+    "id": "R-060",
+    "productId": "P-022",
+    "customerId": "C-010",
+    "rating": 3,
+    "comment": "Average"
+  },
+  {
+    "id": "R-061",
+    "productId": "P-023",
+    "customerId": "C-013",
+    "rating": 4,
+    "comment": "Good value"
+  },
+  {
+    "id": "R-062",
+    "productId": "P-023",
+    "customerId": "C-011",
+    "rating": 2,
+    "comment": "Would buy again"
+  },
+  {
+    "id": "R-063",
+    "productId": "P-023",
+    "customerId": "C-011",
+    "rating": 5,
+    "comment": "Good value"
+  },
+  {
+    "id": "R-064",
+    "productId": "P-024",
+    "customerId": "C-023",
+    "rating": 2,
+    "comment": "Delivery was slow"
+  },
+  {
+    "id": "R-065",
+    "productId": "P-024",
+    "customerId": "C-010",
+    "rating": 4,
+    "comment": "Would buy again"
+  },
+  {
+    "id": "R-066",
+    "productId": "P-025",
+    "customerId": "C-013",
+    "rating": 5,
+    "comment": "Excellent quality"
+  },
+  {
+    "id": "R-067",
+    "productId": "P-026",
+    "customerId": "C-012",
+    "rating": 5,
+    "comment": "Would buy again"
+  },
+  {
+    "id": "R-068",
+    "productId": "P-027",
+    "customerId": "C-009",
+    "rating": 2,
+    "comment": "Good value"
+  },
+  {
+    "id": "R-069",
+    "productId": "P-028",
+    "customerId": "C-021",
+    "rating": 3,
+    "comment": "Works as expected"
+  },
+  {
+    "id": "R-070",
+    "productId": "P-028",
+    "customerId": "C-009",
+    "rating": 5,
+    "comment": "Excellent quality"
+  },
+  {
+    "id": "R-071",
+    "productId": "P-028",
+    "customerId": "C-011",
+    "rating": 3,
+    "comment": "Would buy again"
+  }
+]

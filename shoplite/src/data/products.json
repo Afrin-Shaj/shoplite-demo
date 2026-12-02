@@ -1,0 +1,254 @@
+[
+  {
+    "id": "P-001",
+    "name": "Basmati Rice 5kg",
+    "categoryId": "cat-1",
+    "price": 289,
+    "deleted": false
+  },
+  {
+    "id": "P-002",
+    "name": "Whole Wheat Atta 5kg",
+    "categoryId": "cat-1",
+    "price": 689,
+    "deleted": false
+  },
+  {
+    "id": "P-003",
+    "name": "Toor Dal 1kg",
+    "categoryId": "cat-1",
+    "price": 179,
+    "deleted": false
+  },
+  {
+    "id": "P-004",
+    "name": "Cold Pressed Oil 1L",
+    "categoryId": "cat-1",
+    "price": 339,
+    "deleted": false
+  },
+  {
+    "id": "P-005",
+    "name": "Green Tea 100 bags",
+    "categoryId": "cat-1",
+    "price": 499,
+    "deleted": false
+  },
+  {
+    "id": "P-006",
+    "name": "Organic Honey 500g",
+    "categoryId": "cat-1",
+    "price": 119,
+    "deleted": false
+  },
+  {
+    "id": "P-007",
+    "name": "Wireless Earbuds",
+    "categoryId": "cat-2",
+    "price": 1168,
+    "deleted": false
+  },
+  {
+    "id": "P-008",
+    "name": "USB-C Charger 33W",
+    "categoryId": "cat-2",
+    "price": 3538,
+    "deleted": false
+  },
+  {
+    "id": "P-009",
+    "name": "Bluetooth Speaker",
+    "categoryId": "cat-2",
+    "price": 1278,
+    "deleted": false
+  },
+  {
+    "id": "P-010",
+    "name": "Power Bank 20000mAh",
+    "categoryId": "cat-2",
+    "price": 2668,
+    "deleted": false
+  },
+  {
+    "id": "P-011",
+    "name": "Smart Watch",
+    "categoryId": "cat-2",
+    "price": 3778,
+    "deleted": false
+  },
+  {
+    "id": "P-012",
+    "name": "Webcam 1080p",
+    "categoryId": "cat-2",
+    "price": 1088,
+    "deleted": false
+  },
+  {
+    "id": "P-013",
+    "name": "Pressure Cooker 5L",
+    "categoryId": "cat-3",
+    "price": 2888,
+    "deleted": false
+  },
+  {
+    "id": "P-014",
+    "name": "Non-stick Pan 28cm",
+    "categoryId": "cat-3",
+    "price": 1388,
+    "deleted": false
+  },
+  {
+    "id": "P-015",
+    "name": "Steel Water Bottle",
+    "categoryId": "cat-3",
+    "price": 488,
+    "deleted": false
+  },
+  {
+    "id": "P-016",
+    "name": "Dinner Set 18pc",
+    "categoryId": "cat-3",
+    "price": 738,
+    "deleted": false
+  },
+  {
+    "id": "P-017",
+    "name": "Mixer Grinder 750W",
+    "categoryId": "cat-3",
+    "price": 2518,
+    "deleted": false
+  },
+  {
+    "id": "P-018",
+    "name": "Bedsheet Queen",
+    "categoryId": "cat-3",
+    "price": 2438,
+    "deleted": false
+  },
+  {
+    "id": "P-019",
+    "name": "Cotton Kurta",
+    "categoryId": "cat-4",
+    "price": 1108,
+    "deleted": false
+  },
+  {
+    "id": "P-020",
+    "name": "Running Shoes",
+    "categoryId": "cat-4",
+    "price": 2858,
+    "deleted": false
+  },
+  {
+    "id": "P-021",
+    "name": "Denim Jacket",
+    "categoryId": "cat-4",
+    "price": 1318,
+    "deleted": false
+  },
+  {
+    "id": "P-022",
+    "name": "Silk Saree",
+    "categoryId": "cat-4",
+    "price": 4738,
+    "deleted": false
+  },
+  {
+    "id": "P-023",
+    "name": "Leather Wallet",
+    "categoryId": "cat-4",
+    "price": 998,
+    "deleted": false
+  },
+  {
+    "id": "P-024",
+    "name": "Sports Cap",
+    "categoryId": "cat-4",
+    "price": 1658,
+    "deleted": false
+  },
+  {
+    "id": "P-025",
+    "name": "Clean Code",
+    "categoryId": "cat-5",
+    "price": 338,
+    "deleted": false
+  },
+  {
+    "id": "P-026",
+    "name": "Atomic Habits",
+    "categoryId": "cat-5",
+    "price": 598,
+    "deleted": false
+  },
+  {
+    "id": "P-027",
+    "name": "The Pragmatic Programmer",
+    "categoryId": "cat-5",
+    "price": 598,
+    "deleted": false
+  },
+  {
+    "id": "P-028",
+    "name": "Sapiens",
+    "categoryId": "cat-5",
+    "price": 568,
+    "deleted": false
+  },
+  {
+    "id": "P-029",
+    "name": "Rich Dad Poor Dad",
+    "categoryId": "cat-5",
+    "price": 228,
+    "deleted": false
+  },
+  {
+    "id": "P-030",
+    "name": "Wings of Fire",
+    "categoryId": "cat-5",
+    "price": 558,
+    "deleted": false
+  },
+  {
+    "id": "P-031",
+    "name": "Yoga Mat",
+    "categoryId": "cat-6",
+    "price": 2278,
+    "deleted": false
+  },
+  {
+    "id": "P-032",
+    "name": "Cricket Bat",
+    "categoryId": "cat-6",
+    "price": 498,
+    "deleted": false
+  },
+  {
+    "id": "P-033",
+    "name": "Football Size 5",
+    "categoryId": "cat-6",
+    "price": 1378,
+    "deleted": false
+  },
+  {
+    "id": "P-034",
+    "name": "Dumbbell Set 10kg",
+    "categoryId": "cat-6",
+    "price": 478,
+    "deleted": false
+  },
+  {
+    "id": "P-035",
+    "name": "Badminton Racket",
+    "categoryId": "cat-6",
+    "price": 928,
+    "deleted": false
+  },
+  {
+    "id": "P-036",
+    "name": "Cycling Gloves",
+    "categoryId": "cat-6",
+    "price": 1728,
+    "deleted": false
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "cat-1",
+    "name": "Groceries"
+  },
+  {
+    "id": "cat-2",
+    "name": "Electronics"
+  },
+  {
+    "id": "cat-3",
+    "name": "Home & Kitchen"
+  },
+  {
+    "id": "cat-4",
+    "name": "Fashion"
+  },
+  {
+    "id": "cat-5",
+    "name": "Books"
+  },
+  {
+    "id": "cat-6",
+    "name": "Sports"
+  }
+]

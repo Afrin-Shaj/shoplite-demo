@@ -1,0 +1,182 @@
+[
+  {
+    "productId": "P-001",
+    "stock": 4,
+    "reserved": 0
+  },
+  {
+    "productId": "P-002",
+    "stock": 15,
+    "reserved": 0
+  },
+  {
+    "productId": "P-003",
+    "stock": 8,
+    "reserved": 0
+  },
+  {
+    "productId": "P-004",
+    "stock": 4,
+    "reserved": 0
+  },
+  {
+    "productId": "P-005",
+    "stock": 15,
+    "reserved": 0
+  },
+  {
+    "productId": "P-006",
+    "stock": 2,
+    "reserved": 0
+  },
+  {
+    "productId": "P-007",
+    "stock": 0,
+    "reserved": 0
+  },
+  {
+    "productId": "P-008",
+    "stock": 15,
+    "reserved": 0
+  },
+  {
+    "productId": "P-009",
+    "stock": 30,
+    "reserved": 0
+  },
+  {
+    "productId": "P-010",
+    "stock": 2,
+    "reserved": 0
+  },
+  {
+    "productId": "P-011",
+    "stock": 0,
+    "reserved": 0
+  },
+  {
+    "productId": "P-012",
+    "stock": 2,
+    "reserved": 0
+  },
+  {
+    "productId": "P-013",
+    "stock": 4,
+    "reserved": 0
+  },
+  {
+    "productId": "P-014",
+    "stock": 0,
+    "reserved": 0
+  },
+  {
+    "productId": "P-015",
+    "stock": 2,
+    "reserved": 0
+  },
+  {
+    "productId": "P-016",
+    "stock": 2,
+    "reserved": 0
+  },
+  {
+    "productId": "P-017",
+    "stock": 4,
+    "reserved": 0
+  },
+  {
+    "productId": "P-018",
+    "stock": 30,
+    "reserved": 0
+  },
+  {
+    "productId": "P-019",
+    "stock": 4,
+    "reserved": 0
+  },
+  {
+    "productId": "P-020",
+    "stock": 15,
+    "reserved": 0
+  },
+  {
+    "productId": "P-021",
+    "stock": 60,
+    "reserved": 0
+  },
+  {
+    "productId": "P-022",
+    "stock": 2,
+    "reserved": 0
+  },
+  {
+    "productId": "P-023",
+    "stock": 4,
+    "reserved": 0
+  },
+  {
+    "productId": "P-024",
+    "stock": 8,
+    "reserved": 0
+  },
+  {
+    "productId": "P-025",
+    "stock": 15,
+    "reserved": 0
+  },
+  {
+    "productId": "P-026",
+    "stock": 30,
+    "reserved": 0
+  },
+  {
+    "productId": "P-027",
+    "stock": 2,
+    "reserved": 0
+  },
+  {
+    "productId": "P-028",
+    "stock": 4,
+    "reserved": 0
+  },
+  {
+    "productId": "P-029",
+    "stock": 4,
+    "reserved": 0
+  },
+  {
+    "productId": "P-030",
+    "stock": 60,
+    "reserved": 0
+  },
+  {
+    "productId": "P-031",
+    "stock": 0,
+    "reserved": 0
+  },
+  {
+    "productId": "P-032",
+    "stock": 4,
+    "reserved": 0
+  },
+  {
+    "productId": "P-033",
+    "stock": 0,
+    "reserved": 0
+  },
+  {
+    "productId": "P-034",
+    "stock": 0,
+    "reserved": 0
+  },
+  {
+    "productId": "P-035",
+    "stock": 0,
+    "reserved": 0
+  },
+  {
+    "productId": "P-036",
+    "stock": 30,
+    "reserved": 0
+  }
+]

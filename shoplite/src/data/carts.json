@@ -1,0 +1,19 @@
+[
+  {
+    "customerId": "C-001",
+    "items": [
+      {
+        "productId": "P-001",
+        "qty": 2
+      },
+      {
+        "productId": "P-008",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "customerId": "C-002",
+    "items": []
+  }
+]

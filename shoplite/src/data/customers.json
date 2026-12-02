@@ -1,0 +1,170 @@
+[
+  {
+    "id": "C-001",
+    "name": "Aarav Iyer",
+    "email": "aarav.iyer@example.com",
+    "city": "Delhi",
+    "pincode": "560034"
+  },
+  {
+    "id": "C-002",
+    "name": "Diya Khan",
+    "email": "diya.khan@example.com",
+    "city": "Kochi",
+    "pincode": "600017"
+  },
+  {
+    "id": "C-003",
+    "name": "Kabir Nair",
+    "email": "kabir.nair@example.com",
+    "city": "Kochi",
+    "pincode": "400050"
+  },
+  {
+    "id": "C-004",
+    "name": "Meera Gupta",
+    "email": "meera.gupta@example.com",
+    "city": "Kochi",
+    "pincode": "500081"
+  },
+  {
+    "id": "C-005",
+    "name": "Rohan Reddy",
+    "email": "rohan.reddy@example.com",
+    "city": "Pune",
+    "pincode": "560034"
+  },
+  {
+    "id": "C-006",
+    "name": "Ananya Patel",
+    "email": "ananya.patel@example.com",
+    "city": "Chennai",
+    "pincode": "682020"
+  },
+  {
+    "id": "C-007",
+    "name": "Vihaan Menon",
+    "email": "vihaan.menon@example.com",
+    "city": "Kochi",
+    "pincode": "411001"
+  },
+  {
+    "id": "C-008",
+    "name": "Isha Singh",
+    "email": "isha.singh@example.com",
+    "city": "Bengaluru",
+    "pincode": "400050"
+  },
+  {
+    "id": "C-009",
+    "name": "Arjun Das",
+    "email": "arjun.das@example.com",
+    "city": "Chennai",
+    "pincode": "682020"
+  },
+  {
+    "id": "C-010",
+    "name": "Kavya Joshi",
+    "email": "kavya.joshi@example.com",
+    "city": "Pune",
+    "pincode": "600017"
+  },
+  {
+    "id": "C-011",
+    "name": "Reyansh Bose",
+    "email": "reyansh.bose@example.com",
+    "city": "Kochi",
+    "pincode": "600017"
+  },
+  {
+    "id": "C-012",
+    "name": "Saanvi Sharma",
+    "email": "saanvi.sharma@example.com",
+    "city": "Kochi",
+    "pincode": "560034"
+  },
+  {
+    "id": "C-013",
+    "name": "Aditya Iyer",
+    "email": "aditya.iyer@example.com",
+    "city": "Delhi",
+    "pincode": "411001"
+  },
+  {
+    "id": "C-014",
+    "name": "Myra Khan",
+    "email": "myra.khan@example.com",
+    "city": "Kochi",
+    "pincode": "110016"
+  },
+  {
+    "id": "C-015",
+    "name": "Ishaan Nair",
+    "email": "ishaan.nair@example.com",
+    "city": "Hyderabad",
+    "pincode": "400050"
+  },
+  {
+    "id": "C-016",
+    "name": "Anika Gupta",
+    "email": "anika.gupta@example.com",
+    "city": "Delhi",
+    "pincode": "682020"
+  },
+  {
+    "id": "C-017",
+    "name": "Dev Reddy",
+    "email": "dev.reddy@example.com",
+    "city": "Delhi",
+    "pincode": "400050"
+  },
+  {
+    "id": "C-018",
+    "name": "Tara Patel",
+    "email": "tara.patel@example.com",
+    "city": "Mumbai",
+    "pincode": "560034"
+  },
+  {
+    "id": "C-019",
+    "name": "Nikhil Menon",
+    "email": "nikhil.menon@example.com",
+    "city": "Hyderabad",
+    "pincode": "560034"
+  },
+  {
+    "id": "C-020",
+    "name": "Pooja Singh",
+    "email": "pooja.singh@example.com",
+    "city": "Pune",
+    "pincode": "500081"
+  },
+  {
+    "id": "C-021",
+    "name": "Rahul Das",
+    "email": "rahul.das@example.com",
+    "city": "Bengaluru",
+    "pincode": "600017"
+  },
+  {
+    "id": "C-022",
+    "name": "Sneha Joshi",
+    "email": "sneha.joshi@example.com",
+    "city": "Kochi",
+    "pincode": "400050"
+  },
+  {
+    "id": "C-023",
+    "name": "Varun Bose",
+    "email": "varun.bose@example.com",
+    "city": "Kochi",
+    "pincode": "110016"
+  },
+  {
+    "id": "C-024",
+    "name": "Zara Sharma",
+    "email": "zara.sharma@example.com",
+    "city": "Mumbai",
+    "pincode": "411001"
+  }
+]
